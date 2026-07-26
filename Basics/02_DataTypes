@@ -1,0 +1,10 @@
+let name = "ajith"
+let age = 34
+let email;
+let PHno = null;
+
+console.log(typeof name)
+console.log(typeof age)
+console.log(typeof email)
+console.log(typeof PHno)
+
